@@ -1,1 +1,1 @@
-a
+This a project for learning full-stack development.
